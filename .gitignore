@@ -1,0 +1,29 @@
+.Ds_store
+
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+
+
+*.log
+*.tmp
+*.bak
+
+.env
+.env.*
+!.env.example
+!.env.sample
+
+
+
+
+
+
+
+git add .
+git commit -m "qyuruiek"
+git branch -m main
+git remote -v
+git push -u origin main
