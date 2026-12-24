@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="الموقع الشخصي ومعرض أعمال قصي وضاح الحذيفي، طالب تقنية معلومات ومهتم بتطوير الويب وتطبيقات الهاتف.">
+  <meta name="theme-color" content="#0b1020">
+  <title>قصي وضاح الحذيفي | مطور ومهتم بالتقنية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?
+
+family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <div class="progress-line" id="progressLine"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#home" aria-label="العودة إلى الرئيسية"><span class="brand-mark">QH</span><span>Qusai<span
+            class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <a href="#about" class="nav-link" data-ar="من أنا" data-en="About">من أنا</a>
+        <a href="#skills" class="nav-link" data-ar="مهاراتي" data-en="Skills">مهاراتي</a>
+        <a href="#journey" class="nav-link" data-ar="رحلتي" data-en="Journey">رحلتي</a>
+        <a href="#projects" class="nav-link" data-ar="مشاريعي" data-en="Projects">مشاريعي</a>
+        <a href="#services" class="nav-link" data-ar="ما أقدمه" data-en="Services">ما أقدمه</a>
+        <a href="#contact" class="nav-link" data-ar="تواصل معي" data-en="Contact">تواصل معي</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="languageToggle" aria-label="تغيير اللغة">EN</button>
+        <button class="icon-btn" id="themeToggle" aria-label="تغيير المظهر">☼</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="availability"><span class="pulse"></span><span data-ar="طالب تقنية معلومات | أتعلم وأبني باستمرار"
+              data-en="IT 
+
+Student | Always learning and building">طالب تقنية معلومات | أتعلم وأبني باستمرار</span></div>
+          <p class="eyebrow" data-ar="مرحباً، أنا" data-en="HELLO, I'M">مرحباً، أنا</p>
+          <h1>قصي وضاح<br><span class="gradient-text">الحذيفي</span></h1>
+          <h2 class="hero-role"><span data-ar="مهتم بـ" data-en="Interested in">مهتم بـ</span> <span id="typedText"
+              class="typed-text">تطوير الويب</span><span class="cursor">|</span></h2>
+          <p class="hero-description"
+            data-ar="طالب تقنية معلومات أسعى إلى تحويل الأفكار إلى حلول رقمية عملية. أتعلم تطوير الويب وتطبيقات الهاتف، وأعمل على بناء مشاريع تساعدني على تطوير مهاراتي خطوة بخطوة."
+            data-en="An Information Technology student passionate about turning ideas into practical digital solutions. I am learning web and mobile development and building 
+
+projects to grow my skills step by step.">طالب تقنية معلومات أسعى إلى تحويل الأفكار إلى حلول رقمية عملية. أتعلم تطوير
+            الويب وتطبيقات الهاتف، وأعمل على بناء مشاريع تساعدني على تطوير مهاراتي خطوة بخطوة.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary"><span data-ar="استكشف مشاريعي" data-en="Explore My Work">استكشف
+                مشاريعي</span> <span>↗</span></a>
+            <a href="#contact" class="btn btn-outline" data-ar="تواصل معي" data-en="Get in Touch">تواصل معي</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/mrqusai711-hue" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+            <a href="https://wa.me/967780581067" target="_blank" rel="noopener" aria- label="WhatsApp">WA</a>
+            <a href="#contact" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="profile-card">
+            <div class="profile-card-top"><span class="window-dot"></span><span class="window-dot"></span><span
+                class="window-dot"></span><span class="card-label">MY PROFILE</span></div>
+            <div class="avatar"><span>QH</span><i class="avatar-spark">✦</i></div>
+            <h3>Qusai Waddah</h3>
+            <p>Information Technology Student</p>
+            <div class="profile-divider"></div>
+
+            <div class="mini-stats">
+              <div><strong>IT</strong><small>Major</small></div>
+              <div><strong>2027</strong><small>Learning</small></div>
+              <div><strong>∞</strong><small>Curiosity</small></div>
+            </div>
+            <div class="floating-tag tag-code"><span>⌘</span> Clean Code</div>
+            <div class="floating-tag tag-creative"><span>✧</span> Keep Creating</div>
+          </div>
+          <div class="hero-badge badge-top">{"code": "create"}</div>
+          <div class="hero-badge badge-bottom">● Open to learning</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-
+
+cue"><span data-ar="اكتشف المزيد" data-en="Scroll to explore">اكتشف المزيد</span><b>↓</b></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">01 / ABOUT</span>
+          <h2 data-ar="دعني أعرّفك <span>بنـفسي</span>" data-en="A little <span>about me</span>">دعني أعرّفك
+            <span>بنـفسي</span></h2>
+          <p data-ar="شغف بالتقنية، فضول للتعلم، وطموح لصناعة أثر."
+            data-en="Passion for technology, curiosity to learn, and ambition to make an impact.">شغف بالتقنية، فضول
+            للتعلم، وطموح لصناعة أثر.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-story glass-card 
+
+reveal">
+            <div class="card-icon">✦</div>
+            <h3 data-ar="من الفكرة إلى التطبيق" data-en="From idea to implementation">من الفكرة إلى التطبيق</h3>
+            <p data-ar="أنا قصي، طالب بكالوريوس تقنية معلومات في السنة الثالثة. أستمتع بفهم طريقة عمل الأنظمة وبناء تطبيقات ومواقع ويب تجمع بين سهولة الاستخدام والتنظيم. أؤمن أن أفضل طريقة للتعلم هي التطبيق العملي، لذلك أحرص على تنفيذ مشاريع تعليمية وتجربة تقنيات مختلفة."
+              data-en="I am Qusai, a third-year Information Technology bachelor's student. I enjoy understanding how systems work and building websites and applications that combine usability with thoughtful structure. I believe the best way to learn is through practice, so I focus on hands-on projects and exploring different technologies.">
+              أنا قصي، طالب بكالوريوس تقنية معلومات في السنة الثالثة. أستمتع بفهم طريقة عمل الأنظمة وبناء تطبيقات ومواقع
+              ويب تجمع بين سهولة الاستخدام والتنظيم. أؤمن أن أفضل طريقة للتعلم هي
+
+              التطبيق العملي، لذلك أحرص على تنفيذ مشاريع تعليمية وتجربة تقنيات مختلفة.</p>
+            <p data-ar="هدفي هو الاستمرار في تطوير مهاراتي التقنية، والعمل على مشاريع أكثر تقدماً، وبناء أساس قوي يؤهلني للانطلاق في المجال التقني."
+              data-en="My goal is to keep improving my technical skills, work on more advanced projects, and build a strong foundation for a career in technology.">
+              هدفي هو الاستمرار في تطوير مهاراتي التقنية، والعمل على مشاريع أكثر تقدماً، وبناء أساس قوي يؤهلني للانطلاق
+              في المجال التقني.</p>
+          </div>
+          <div class="about-facts reveal">
+            <div class="fact-card"><span class="fact-icon">🎓</span>
+              <div><small data-ar="التخصص" data-en="Major">التخصص</small><strong data-ar="تقنية المعلومات"
+                  data-en="Information Technology">تقنية المعلومات</strong></div>
+            </div>
+            <div class="fact-card"><span class="fact-icon">📍</span>
+              <div><small data-ar="الموقع" data-en="Location">الموقع</small><strong data-ar="اليمن"
+                  data-en="Yemen">اليمن</strong></div>
+            </div>
+            <div class="fact-card"><span class="fact-icon">💡</span>
+              <div><small data-ar="اهتماماتي" data-en="Interests">اهتماماتي</small><strong>Web · Mobile ·
+                  Backend</strong></div>
+            </div>
+            <div class="fact-card"><span class="fact-icon">🚀</span>
+              <div><small data-ar="تركيزي الحالي" data-en="Current focus">تركيزي الحالي</small><strong
+                  data-ar="التعلم وبناء المشاريع" data-en="Learning & Projects">التعلم وبناء المشاريع</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">02 / TOOLKIT</span>
+          <h2 data-ar="الأدوات التي أستخدمها <span>وأتعلمها</span>" data-en="Tools I use <span>& learn</span>">الأدوات
+            التي أستخدمها <span>وأتعلمها</span></h2>
+          <p data-ar="مجموعة من التقنيات التي أتعامل معها في رحلتي التعليمية."
+            data-en="A collection of technologies I work with throughout my learning journey.">مجموعة من التقنيات التي
+            أتعامل معها في رحلتي التعليمية.</p>
+        </div>
+        <div class="skill-groups">
+          <article class="skill-panel reveal">
+            <div class="panel-heading"><span class="panel-symbol">&lt;/&gt;</span>
+              <div>
+                <h3 data-ar="تطوير الويب" data- en="Web Development">تطوير الويب</h3>
+                <p data-ar="بناء صفحات ومواقع الويب" data-en="Building websites and web pages">بناء صفحات ومواقع الويب
+                </p>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta"><span>HTML5</span><small>Markup</small></div>
+                <div class="skill-track"><span style="--level:88%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>CSS3</span><small>Styling</small></div>
+                <div class="skill-track"><span style="--level:78%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>JavaScript</span><small>Programming</small></div>
+                <div class="skill-track"><span style="--level:65%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>PHP / Laravel</span><small>Backend</small></div>
+                <div class="skill-track"><span style="--level:62%"></span></div>
+              </div>
+            </div>
+          </article>
+          <article class="skill-panel reveal">
+            <div class="panel-heading"><span class="panel-symbol">◈</span>
+              <div>
+                <h3 data-ar="تطبيقات الهاتف" data-en="Mobile Development">تطبيقات الهاتف</h3>
+                <p data-ar="تجربة بناء تطبيقات عملية" data-en="Practicing mobile app development">تجربة بناء تطبيقات
+                  عملية</p>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta"><span>Flutter</span><small>Framework</small></div>
+                <div class="skill-track"><span style="--level:65%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>Dart</ span><small>Language</small></div>
+                <div class="skill-track"><span style="--level:63%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>SQLite</span><small>Database</small></div>
+                <div class="skill-track"><span style="--level:68%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>REST API</span><small>Integration</small></div>
+                <div class="skill-track"><span style="--level:60%"></span></div>
+              </div>
+            </div>
+          </article>
+          <article class="skill-panel reveal">
+            <div class="panel-heading"><span class="panel-symbol">▤</span>
+              <div>
+                <h3 data-ar="قواعد البيانات" data-en="Databases">قواعد البيانات</h3>
+                <p data-ar="تخزين البيانات وإدارتها" data-en="Storing and managing data">تخزين البيانات وإدارتها</ p>
+              </div>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-meta"><span>MySQL</span><small>Relational DB</small></div>
+                <div class="skill-track"><span style="--level:67%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>SQL</span><small>Query Language</small></div>
+                <div class="skill-track"><span style="--level:70%"></span></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-meta"><span>Database Design</span><small>Modeling</small></div>
+                <div class="skill-track"><span style="--level:58%"></span></div>
+              </div>
+            </div>
+          </article>
+          <article class="skill-panel reveal">
+            <div class="panel-heading"><span class="panel-symbol">⌘</span>
+              <div>
+                <h3 data-ar="أدوات وبيئة العمل" data-en="Tools & 
+
+Workflow">أدوات وبيئة العمل</h3>
+                <p data-ar="أدوات التطوير وإدارة المشاريع" data-en="Development and project tools">أدوات التطوير وإدارة
+                  المشاريع</p>
+              </div>
+            </div>
+            <div class="tool-chips"><span>Git</span><span>GitHub</span><span>VS
+                Code</span><span>Postman</span><span>Android Studio</span><span>Laragon</span><span>Figma
+                (Basics)</span><span>Linux (Basics)</span></div>
+          </article>
+        </div>
+        <p class="skill-note"
+          data-ar="ملاحظة: مؤشرات المهارات تعبر عن تقدير تعليمي ذاتي وليست اختبارات أو شهادات رسمية."
+          data-en="Note: Skill indicators are self-assessed learning estimates, not formal test results or certifications.">
+          ملاحظة: مؤشرات المهارات تعبر عن تقدير تعليمي ذاتي وليست اختبارات أو شهادات رسمية.</p>
+
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">03 / JOURNEY</span>
+          <h2 data-ar="رحلتي <span>التعليمية</span>" data-en="My learning <span>journey</span>">رحلتي
+            <span>التعليمية</span></h2>
+          <p data-ar="خطوات متواصلة لبناء معرفة تقنية وتطبيقها."
+            data-en="Continuous steps toward building and applying technical knowledge.">خطوات متواصلة لبناء معرفة تقنية
+            وتطبيقها.</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal"><span class="timeline-dot"></span>
+            <div class="timeline-
+
+date">CURRENT</div>
+            <div class="timeline-card"><span class="timeline-tag" data-ar="التعليم الجامعي" data-en="University">التعليم
+                الجامعي</span>
+              <h3 data-ar="بكالوريوس تقنية المعلومات" data-en="Bachelor's in Information Technology">بكالوريوس تقنية
+                المعلومات</h3>
+              <p data-ar="السنة الثالثة — دراسة مفاهيم وتقنيات تقنية المعلومات، وتحويل المعرفة الأكاديمية إلى تطبيقات ومشاريع عملية."
+                data-en="Third year — studying IT concepts and technologies while turning academic knowledge into practical applications and projects.">
+                السنة الثالثة — دراسة مفاهيم وتقنيات تقنية المعلومات، وتحويل المعرفة الأكاديمية إلى تطبيقات ومشاريع
+                عملية.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span>
+            <div class="timeline-date">PRACTICE</div>
+            <div class="timeline-card"><span class="timeline-tag" data- ar="تطوير تطبيقات الهاتف"
+                data-en="Mobile Development">تطوير تطبيقات الهاتف</span>
+              <h3>Flutter & Dart</h3>
+              <p data-ar="التدرب على بناء واجهات متعددة الشاشات، وإدارة الحالة، والتعامل مع قواعد البيانات المحلية وواجهات API."
+                data-en="Practicing multi-screen interfaces, state management, local databases, and API integration.">
+                التدرب على بناء واجهات متعددة الشاشات، وإدارة الحالة، والتعامل مع قواعد البيانات المحلية وواجهات API.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item reveal"><span class="timeline-dot"></span>
+            <div class="timeline-date">PRACTICE</div>
+            <div class="timeline-card"><span class="timeline-tag" data-ar="تطوير الأنظمة"
+                data-en="System Development">تطوير الأنظمة</span>
+              <h3>Laravel · MySQL · REST API</h3>
+              <p data-ar="تجربة بناء واجهات خلفية، وتنظيم قواعد البيانات، وربط تطبيق الهاتف بالخادم." data-
+                en="Exploring backend development, database organization, and connecting mobile apps to servers.">تجربة
+                بناء واجهات خلفية، وتنظيم قواعد البيانات، وربط تطبيق الهاتف بالخادم.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">04 / SELECTED WORK</span>
+          <h2 data-ar="مشاريع أعمل <span>عليها</span>" data-en="Projects I have <span>built</span>">مشاريع أعمل
+            <span>عليها</span></h2>
+          <p data-ar="تطبيقات ومشاريع تعليمية أستخدمها لتطوير مهاراتي وحل مشكلات عملية." data-en="Learning projects and 
+
+applications I use to develop my skills and solve practical problems.">تطبيقات ومشاريع تعليمية أستخدمها لتطوير مهاراتي
+            وحل مشكلات عملية.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card featured-project reveal">
+            <div class="project-art art-expense">
+              <div class="mock-window">
+                <div class="mock-top"><i></i><i></i><i></i></div>
+                <div class="mock-title">Expense Overview</div>
+                <div class="mock-total">$ 1,250.00</div>
+                <div class="mock-bars"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+                <div class="mock-lines"><i></i><i></i><i></i></div>
+              </div><span class="art-label">01 / MOBILE APP</span>
+            </div>
+            <div class="project-content">
+              <div class="project-type" data-ar="تطبيق هاتف" data-en="Mobile Application">تطبيق هاتف</div>
+              <h3>Expense Tracker</h3>
+              <p data-ar="تطبيق تعليمي 
+
+لتسجيل المصروفات ومتابعة العمليات المالية اليومية، مع تنظيم البيانات محلياً باستخدام SQLite."
+                data-en="A learning app for recording expenses and tracking daily transactions, with local data storage using SQLite.">
+                تطبيق تعليمي لتسجيل المصروفات ومتابعة العمليات المالية اليومية، مع تنظيم البيانات محلياً باستخدام
+                SQLite.</p>
+              <div class="project-tags"><span>Flutter</span><span>Dart</span><span>SQLite</span></div><a
+                class="project-link" href="https://github.com/mrqusai711-hue" target="_blank" rel="noopener"><span
+                  data-ar="استكشف على GitHub" data-en="Explore on GitHub">استكشف على GitHub</span> ↗</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art art-clinic">
+              <div class="clinic-ui">
+                <div class="clinic-sidebar"></div>
+                <div class="clinic-main">
+                  <div class="clinic-
+
+heading"></div>
+                  <div class="doctor-row"><i></i><b></b><em></em></div>
+                  <div class="doctor-row"><i></i><b></b><em></em></div>
+                  <div class="doctor-row"><i></i><b></b><em></em></div>
+                </div>
+              </div><span class="art-label">02 / API SYSTEM</span>
+            </div>
+            <div class="project-content">
+              <div class="project-type" data-ar="نظام حجز" data-en="Booking System">نظام حجز</div>
+              <h3>Clinic Booking System</h3>
+              <p data-ar="مشروع تدريبي لنظام حجز عيادات يربط واجهة تطبيق الهاتف بخادم API وقاعدة بيانات لإدارة المستخدمين والمواعيد."
+                data-en="A training clinic booking system connecting a mobile app to an API backend and database for managing users and appointments.">
+                مشروع تدريبي لنظام حجز عيادات يربط واجهة تطبيق الهاتف بخادم API وقاعدة بيانات لإدارة المستخدمين
+                والمواعيد.</p>
+              <div class="project-tags"><span>Laravel</span><span>MySQL</ span><span>Flutter</span><span>API</span>
+              </div><a class="project-link" href="https://github.com/mrqusai711-hue" target="_blank"
+                rel="noopener"><span data-ar="استكشف على GitHub" data-en="Explore on GitHub">استكشف على GitHub</span>
+                ↗</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-art art-portfolio">
+              <div class="portfolio-ui">
+                <div class="port-nav"></div>
+                <div class="port-hero">
+                  <div></div><i></i>
+                </div>
+                <div class="port-cards"><b></b><b></b><b></b></div>
+              </div><span class="art-label">03 / WEB DESIGN</span>
+            </div>
+            <div class="project-content">
+              <div class="project-type" data-ar="موقع شخصي" data-en="Personal Website">موقع شخصي</div>
+              <h3>Personal Portfolio</h3>
+              <p data-ar="موقع شخصي لعرض نبذة عني ومهاراتي ومشاريعي، مع دعم اللغتين العربية والإنجليزية 
+
+والتصميم المتجاوب."
+                data-en="A personal website showcasing my profile, skills, and projects, with Arabic and English support and responsive design.">
+                موقع شخصي لعرض نبذة عني ومهاراتي ومشاريعي، مع دعم اللغتين العربية والإنجليزية والتصميم المتجاوب.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a
+                class="project-link" href="https://github.com/mrqusai711-hue/Qusai_Portfolio" target="_blank"
+                rel="noopener"><span data-ar="عرض المستودع" data-en="View Repository">عرض المستودع</span> ↗</a>
+            </div>
+          </article>
+        </div>
+        <div class="github-callout reveal">
+          <div><span class="callout-icon">⌘</span>
+            <div>
+              <h3 data-ar="المزيد من التجارب البرمجية" data-en="More code and experiments">المزيد من التجارب البرمجية</
+                  h3>
+                <p data-ar="تابع مستودعاتي ومشاريعي على GitHub."
+                  data-en="Explore my repositories and projects on GitHub.">تابع مستودعاتي ومشاريعي على GitHub.</p>
+            </div>
+          </div><a href="https://github.com/mrqusai711-hue" target="_blank" rel="noopener"
+            class="btn btn-outline">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker">05 / WHAT I DO</span>
+          <h2 data-ar="مجالات أستمتع <span>بالعمل عليها</span>" data-en="Areas I enjoy <span>working on</span>">مجالات
+            أستمتع <span>بالعمل عليها</span></h2>
+          <p data-ar="مجالات أطور نفسي فيها من خلال الدراسة والتطبيق العملي." data-
+            en="Areas I am developing through study and hands-on practice.">مجالات أطور نفسي فيها من خلال الدراسة
+            والتطبيق العملي.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal"><span class="service-number">01</span>
+            <div class="service-icon">▣</div>
+            <h3 data-ar="واجهات الويب" data-en="Web Interfaces">واجهات الويب</h3>
+            <p data-ar="إنشاء صفحات ويب منظمة ومتجاوبة باستخدام HTML وCSS وJavaScript."
+              data-en="Creating structured and responsive web pages with HTML, CSS, and JavaScript.">إنشاء صفحات ويب
+              منظمة ومتجاوبة باستخدام HTML وCSS وJavaScript.</p><span class="service-arrow">↗</span>
+          </article>
+          <article class="service-card reveal"><span class="service-number">02</span>
+            <div class="service-icon">◈</div>
+            <h3 data-ar="تطبيقات الهاتف" data-en="Mobile Apps">تطبيقات الهاتف</h3>
+            <p data-ar="تطوير تطبيقات Flutter تجريبية متعددة الشاشات وربطها بالبيانات."
+              data-en="Developing multi-screen Flutter practice apps and connecting them to data.">تطوير تطبيقات Flutter
+              تجريبية متعددة الشاشات وربطها بالبيانات.</p><span class="service-arrow">↗</span>
+          </article>
+          <article class="service-card reveal"><span class="service-number">03</span>
+            <div class="service-icon">⌘</div>
+            <h3 data-ar="الأنظمة الخلفية" data-en="Backend Systems">الأنظمة الخلفية</h3>
+            <p data-ar="التعرف على بناء APIs وإدارة قواعد البيانات باستخدام Laravel وMySQL."
+              data-en="Learning to build APIs and manage databases using Laravel and MySQL.">التعرف على بناء APIs وإدارة
+              قواعد البيانات باستخدام Laravel وMySQL.</p><span class="service-arrow">↗</span>
+          </article>
+          <article class="service-card 
+
+reveal"><span class="service-number">04</span>
+            <div class="service-icon">◇</div>
+            <h3 data-ar="حل المشكلات" data-en="Problem Solving">حل المشكلات</h3>
+            <p data-ar="تحليل المتطلبات وتقسيم المشكلات إلى خطوات صغيرة قابلة للتنفيذ."
+              data-en="Analyzing requirements and breaking problems into manageable steps.">تحليل المتطلبات وتقسيم
+              المشكلات إلى خطوات صغيرة قابلة للتنفيذ.</p><span class="service-arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section values-section">
+      <div class="container values-layout">
+        <div class="values-intro reveal"><span class="section-kicker">06 / MY APPROACH</span>
+          <h2 data-ar="كيف أتعامل مع <span>التعلم؟</span>" data-en="How I 
+
+approach <span>learning</span>">كيف أتعامل مع <span>التعلم؟</span></h2>
+          <p data-ar="أركز على بناء أساس صحيح، ثم أختبر ما تعلمته في مشروع حقيقي أو تمرين عملي. أتعامل مع الأخطاء باعتبارها جزءاً من رحلة التطور."
+            data-en="I focus on building solid foundations, then testing what I learn in a real project or practical exercise. I treat mistakes as part of the growth process.">
+            أركز على بناء أساس صحيح، ثم أختبر ما تعلمته في مشروع حقيقي أو تمرين عملي. أتعامل مع الأخطاء باعتبارها جزءاً
+            من رحلة التطور.</p>
+        </div>
+        <div class="values-list">
+          <div class="value-row reveal"><span>01</span>
+            <div>
+              <h3 data-ar="التعلم المستمر" data-en="Continuous learning">التعلم المستمر</h3>
+              <p data-ar="أخصص وقتاً لاكتساب معرفة ومهارات جديدة."
+                data-en="Making time to gain new knowledge and skills.">أخصص وقتاً لاكتساب معرفة ومهارات جديدة.</p>
+            </div><b>↗</b>
+          </div>
+          <div class="value-row 
+
+reveal"><span>02</span>
+            <div>
+              <h3 data-ar="التطبيق العملي" data-en="Hands-on practice">التطبيق العملي</h3>
+              <p data-ar="أحول المفاهيم إلى تطبيقات وتجارب قابلة للاختبار."
+                data-en="Turning concepts into testable applications and experiments.">أحول المفاهيم إلى تطبيقات وتجارب
+                قابلة للاختبار.</p>
+            </div><b>↗</b>
+          </div>
+          <div class="value-row reveal"><span>03</span>
+            <div>
+              <h3 data-ar="التنظيم والوضوح" data-en="Clarity & organization">التنظيم والوضوح</h3>
+              <p data-ar="أهتم بترتيب الملفات وكتابة كود يسهل فهمه وتطويره."
+                data-en="Keeping files organized and code readable and maintainable.">أهتم بترتيب الملفات وكتابة كود
+                يسهل فهمه وتطويره.</p>
+            </div><b>↗</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-copy"><span class="section-kicker">07 / CONTACT</span>
+            <h2 data-ar="لديك فكرة؟<br><span>دعنا نتحدث.</span>" data-en="Have an idea?<br><span>Let's connect.</span>">
+              لديك فكرة؟<br><span>دعنا نتحدث.</span></h2>
+            <p data-ar="يسعدني التواصل وتبادل الأفكار حول التقنية والمشاريع وفرص التعلم والتعاون."
+              data-en="I would be glad to connect and exchange ideas about technology, projects, learning, and collaboration.">
+              يسعدني التواصل وتبادل الأفكار حول التقنية والمشاريع وفرص التعلم والتعاون.</p>
+            <div class="contact-methods"><a href="https://github.com/mrqusai711-hue" target="_blank"
+                rel="noopener"><span>⌘</span>
+                <div><small>GitHub</ small><strong>mrqusai711-hue</strong></div>↗
+              </a><a href="https://wa.me/967780581067" target="_blank" rel="noopener"><span>WA</span>
+                <div><small>WhatsApp</small><strong>+967 780 581 067</strong></div>↗
+              </a></div>
+          </div>
+
+          <!-- نموذج البريد الإلكتروني مخفي مؤقتاً مع الاحتفاظ بكامل محتواه -->
+          <!--
+          <form class="contact-form" id="contactForm"><h3 data-ar="أرسل رسالة" data-en="Send a message">أرسل رسالة</h3><p data-ar="هذا النموذج واجهة تجريبية؛ اربطه بخدمة إرسال قبل استخدامه فعلياً." data-en="This is a demo form; connect it to a submission service before using it.">هذا النموذج واجهة تجريبية؛ اربطه بخدمة إرسال قبل استخدامه فعلياً.</p><label for="name" data-ar="الاسم" data-en="Name">الاسم</label><input id="name" 
+
+name="name" type="text" placeholder="اسمك" required><label for="email" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label><input id="email" name="email" type="email" placeholder="name@example.com" required><label for="message" data-ar="رسالتك" data-en="Message">رسالتك</label><textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك هنا..." required></textarea><button class="btn btn-primary form-submit" type="submit"><span data-ar="إرسال تجريبي" data-en="Demo submit">إرسال تجريبي</span> ↗</button><p class="form-feedback" id="formFeedback" role="status"></p></form>
+          -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">QH</span><span>Qusai<span
+            class="brand-dot">.</span></span></a>
+      <p data-ar="صُنع بشغف للتقنية والتعلم." data-en="Built with passion for technology and learning.">صُنع بشغف
+        للتقنية والتعلم.</p><span>© <span id="year"></span> Qusai Waddah Al-Hudhaifi</span>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">↑</button>
+</body>
+
+</html>
